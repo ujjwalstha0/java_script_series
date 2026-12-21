@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>JavaScript Practice</title>
+</head>
+
+<body>
+
+    <h2>Dating website</h2>
+
+    <p id="demo">Hey how are you </p>
+    <p id="date">date</p>
+    <p id="photo"></p>
+    <p id="video"></p>
+
+    <button onclick="changeText()">Ask Name</button>
+    <button onclick="changedate()">Date</button>
+  
+    
+    <script>
+        
+        function changeText() {
+
+            let para = document.getElementById("demo");
+            para.innerHTML = "Ram Bhattrai";
+			para.style.color="blue";
+            para.style.fontSize="60px";
+            para.style.backgroundColor="yellow";
+           
+        }
+        function changedate(){
+            let da=document.getElementById("date");
+            da.innerHTML=new Date();
+            da.style.color="red";
+        }
+       
+       
+    </script>
+
+</body>
+
+</html>

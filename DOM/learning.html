@@ -1,0 +1,89 @@
+<!-- <p id="demo">hello</p>
+<button onclick="changetext()">click</button>
+<script>
+    function changetext() 
+    {
+        let para = document.getElementById("demo");
+        para.innerHTML = "Changed text";
+        para.style.color="red";
+        para.style.fontSize="30px";
+        para.style.fontFamily="Arial";
+
+    }
+</script> -->
+
+
+
+<!-- <p id="demo">hello</p>
+<button onclick="helloprint()">print</button>
+<script>
+
+    function helloprint() 
+    { 
+        let bara = document.getElementById("demo");
+        bara.innerHTML =  Date();
+        bara.style.color="blue";
+    }
+</script> -->
+
+<!-- <p id="demo">read text form html</p>
+<button onclick="readtext()">read</button>
+<script>
+    function readtext(){
+        let para=document.getElementById("demo");
+        console.log(para.innerHTML);
+        // #what does this do ? this is used to print the text in console of browser.here read text from html is printed in console of browser.
+    }
+</script>
+
+<p class="demo">read text form html</p>
+<p class="demo">read text form ht</p>
+<button onclick="readtext()">read</button>
+<script>
+
+    function readtext()
+    {
+        let para=document.getElementsByClassName("demo");
+        console.log(para[1].innerHTML);
+    }
+</script> -->
+
+<!-- <p>paragraph 1</p>
+<p>paragraph 2</p>
+<p>paragraph 3</p>
+<p>paragraph 4</p>
+<button onclick="changeall()">change all</button>
+<script>
+    function changeall(){
+
+        let para=document.getElementsByTagName("p");
+        for(let i=0;i<para.length;i++)
+        {
+            para[i].innerHTML="changed all";
+        }
+    
+    }
+</script> -->
+
+
+<!-- <p class="demo">write</p>
+<p class="demo">demo</p>
+<p class="demo">text</p>
+<button onclick="selectclass()">select class</button>
+<script>
+    function selectclass(){
+        let notes=document.querySelectorAll('.demo');
+        notes.innerHTML="changed";
+        
+    }
+</script> -->
+
+<!-- toggle -->
+ <p id="box">toggle</p>
+ <button onclick="toggle()">toggle</button>
+ <script>
+    
+    function toggle(){
+        let box=document.getElementById("box");
+        box.classList.toggle("active");
+    }   
