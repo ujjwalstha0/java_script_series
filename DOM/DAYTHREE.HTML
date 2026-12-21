@@ -1,13 +1,127 @@
-<!-- change the content of h1 entering in input  -->
+<!-- change the content of h1 entering in input 
 
 <h1 id="changehere">hello</h1>
 <button onclick="inputchfn()">change</button>
 <input id="inputpart" placeholder="name">
+<div id="error">invalid email</div>
+<style>
+    #error{
+        display:none;
+        color:red;
+        font-size:20px;
+    }
+</style>
 <script>
     function inputchfn(){
     let a=document.getElementById("inputpart");
-    document.getelElementById("changehere").innerHTML=a.value;
     console.log(a.value);
+    
+    let b= document.getElementById("error");
+    let pattern=/^[a-zA-Z0-9._-]+@gmail\.com$/;
+    if(pattern.test(a.value))
+    {
+       document.getElementById("changehere").innerHTML=a.value;
+
+       b.style.display="none";
+    }
+    else{
+        b.style.display="block";
+    }
+    
+    
 }
 </script>
 
+
+
+
+<!-- now i want code for two input number and if one is not number then show error message and if both are numbers then show sum of two numbers  -->
+<!-- <p id="sum">Sum is </p>
+<input id="NUM1" placeholder="Enter first number" type="text">
+<input id="NUM2" placeholder="Enter second number" type="text">
+<button onclick="sumfu()" >Calculate Sum</button>
+<div id="error">Invalid input</div>
+<style>
+    #error{
+        display:none;
+        color:red;
+        font-size:20px;
+    }
+</style>
+<script>
+        function sumfu(){
+            let numm1=document.getElementById("NUM1");
+            let numm2=document.getElementById("NUM2");
+            let b= document.getElementById("error");
+            let pattern=/^\d+$/;
+
+            if(pattern.test(numm1.value) && pattern.test(numm2.value)){
+                let sum=parseInt(numm1.value)+parseInt(numm2.value);
+                document.getElementById("sum").innerHTML="Sum is "+sum;
+                b.style.display="none";
+                if(sum>10){
+                    alert("Ur  big");
+                }
+                else{
+                    alert("Ur small");
+                }
+                
+
+      
+                
+            }
+            else{
+                b.style.display="block";
+            }
+
+        }
+</script>
+now i want local storage code for this sum function and also want to show the previous sum in the page when user open the page again
+To implement local storage for the sum function and display the previous sum when the user opens the page again, you can modify your existing code as follows:
+```html -->
+<p id="sum">Sum is </p>
+<input id="NUM1" placeholder="Enter first number" type="text">
+<input id="NUM2" placeholder="Enter second number" type="text">
+<button onclick="sumfu()">Calculate Sum</button>
+<div id="error">Invalid input</div>
+<style>
+    #error{
+        display:none;
+        color:red;
+        font-size:20px;
+    }
+</style>
+<script>
+    // Function to calculate sum and store it in local storage
+    function sumfu() {
+        let numm1 = document.getElementById("NUM1");
+        let numm2 = document.getElementById("NUM2");
+        let b = document.getElementById("error");
+        let pattern = /^\d+$/;
+
+        if (pattern.test(numm1.value) && pattern.test(numm2.value)) {
+            let sum = parseInt(numm1.value) + parseInt(numm2.value);
+            document.getElementById("sum").innerHTML = "Sum is " + sum;
+            b.style.display = "none";
+
+            // Store the sum in local storage
+            localStorage.setItem("previousSum", sum);
+
+            if (sum > 10) {
+                alert("You're big");
+            } else {
+                alert("You're small");
+            }
+        } else {
+            b.style.display = "block";
+        }
+    }
+
+    // Function to display previous sum when the page loads
+    window.onload = function() {
+        let previousSum = localStorage.getItem("previousSum");
+        if (previousSum !== null) {
+            document.getElementById("sum").innerHTML = "Previous Sum was: " + previousSum;
+        }
+    }
+</script>
