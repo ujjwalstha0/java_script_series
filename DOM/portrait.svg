@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 520" role="img" aria-labelledby="title description">
+  <title id="title">Ujjwal Shrestha profile monogram</title>
+  <desc id="description">A simple green and cream illustrated monogram reading US.</desc>
+  <rect width="400" height="520" fill="#d8cba8"/>
+  <circle cx="200" cy="170" r="118" fill="#2f654f"/>
+  <circle cx="200" cy="170" r="88" fill="#f7f4ed"/>
+  <path d="M130 356c20-82 120-82 140 0l38 164H92z" fill="#233d33"/>
+  <text x="200" y="206" text-anchor="middle" fill="#233d33"
+        font-family="Georgia, serif" font-size="118" font-weight="700">US</text>
+  <path d="M0 468c84-34 148-34 200 0s116 34 200 0v52H0z" fill="#bc9d62" opacity=".55"/>
+</svg>
